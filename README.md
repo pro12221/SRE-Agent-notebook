@@ -35,10 +35,14 @@
 - [ ] 05 Agent 工程化
 - [ ] 06 SRE AI Agent
 
+## 参考资料
+
+- [三种主流模型 API 的返回格式](docs/ref-01-model-api-response-formats.md)：OpenAI、Anthropic、Gemini 的返回结构、工具调用、流式和出错格式，附对照表。
+
 ## 目录结构
 
 ```
-docs/   讲义，一篇对应一个知识点
+docs/   讲义（每个知识点一篇）和参考资料（ref- 开头）
 lab/    实验脚本，只依赖 Python 标准库
 ```
 
