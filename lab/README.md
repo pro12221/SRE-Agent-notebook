@@ -25,6 +25,7 @@ key 只放在本机的环境变量或私密配置文件里，不要写进任何�
 |---|---|---|
 | `02_measure_tokens.py` | 01.2 | 测量一段文本占多少个输入 token |
 | `03_hallucination.py` | 01.3 | 用 5 个容易出问题的问法测试模型是否会编造 |
+| `04_prompt_ab.py` | 01.4 | 对照模糊提示词和结构化提示词的输出质量，并测试数据里藏入假指令时模型的反应 |
 
 在仓库根目录运行：
 
@@ -33,6 +34,10 @@ python3 -I lab/02_measure_tokens.py "要测量的文本"
 
 python3 -I lab/03_hallucination.py             # 5 次模型调用
 python3 -I lab/03_hallucination.py --offline   # 不调用模型，只看提示词和代码算出的对照值
+
+python3 -I lab/04_prompt_ab.py                 # 4 组实验各 3 次，共 12 次模型调用
+python3 -I lab/04_prompt_ab.py 1a 1b           # 只跑指定的组
+python3 -I lab/04_prompt_ab.py --offline       # 不调用模型，只看提示词和代码算出的真值
 ```
 
 ## 讲义里的数字

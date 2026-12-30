@@ -26,7 +26,7 @@
 - [x] 01.1 [LLM API 是一个无状态的「文本 → 文本」函数](docs/01-01-llm-api-stateless.md)
 - [x] 01.2 [Token 与上下文窗口](docs/01-02-token-context-window.md)
 - [x] 01.3 [模型幻觉与能力边界](docs/01-03-hallucination-boundaries.md)
-- [ ] 01.4 Prompt Engineering
+- [x] 01.4 [Prompt Engineering](docs/01-04-prompt-engineering.md)
 - [ ] 01.5 Context Engineering
 - [ ] 01.6 模型选择与成本控制
 - [ ] 02 AI 高效使用
