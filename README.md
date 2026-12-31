@@ -28,7 +28,7 @@
 - [x] 01.3 [模型幻觉与能力边界](docs/01-03-hallucination-boundaries.md)
 - [x] 01.4 [Prompt Engineering](docs/01-04-prompt-engineering.md)
 - [x] 01.5 [Context Engineering](docs/01-05-context-engineering.md)
-- [ ] 01.6 模型选择与成本控制
+- [x] 01.6 [模型选择与成本控制](docs/01-06-model-selection-cost.md)（讲义已完成；实测数字待补，原因见讲义第 4 节）
 - [ ] 02 AI 高效使用
 - [ ] 03 Agent 核心开发
 - [ ] 04 知识管理
